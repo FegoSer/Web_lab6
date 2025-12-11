@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Варіант 4 - Введення</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="block block1">
+          <button class="header-button"><h1>I am batman</h1></button>
+          <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+        
+        <div class="block block2">
+            <h1>second block</h1>
+            <ul>
+                <li>
+                <button class="list-button"><a href="./index.html">Main Page (Введення)</a></button>
+                </li>
+                <li>
+                  <button class="list-button"><a href="./view.html">View Page (Перегляд Tabs)</a></button>
+                </li>
+                <li>
+                  <button class="list-button"><a href="./b.html">Contact Us</a></button>
+                </li>
+                <li>
+                  <button class="list-button"><a href="./c.html">Reviews</a></button>
+                </li>
+                <li>
+                  <button class="list-button"><a href="./d.html">Products</a></button>
+                </li>
+              </ul>
+        </div>
+
+        <div class="block block3" id="tab-input-form">
+           <h3>Створення Об'єкта "Tabs" (Варіант 4)</h3>
+           <p>Введіть заголовки та контент для вкладок. Кількість елементів довільна.</p>
+           
+           <div id="tabs-container">
+             <div class="tab-item">
+               <h4>Вкладка 1</h4>
+               <label for="title1">Заголовок:</label>
+               <input type="text" id="title1" class="tab-title" required value="Вкладка 1 Title">
+               <br>
+               <label for="content1">Контент:</label>
+               <textarea id="content1" class="tab-content" rows="3" required>Це контент першої вкладки.</textarea>
+             </div>
+           </div>
+           
+           <button id="add-tab-btn">➕ Додати Вкладку</button>
+           <button id="save-data-btn">💾 Зберегти на Сервер (AJAX + PHP)</button>
+
+           <p id="save-status"></p>
+        </div>
+
+        <div class="block block4">
+            <p>Lorem ipsum dolor sit amet.</p>
+        </div>
+
+        <div class="block block5">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <div class="block block6">
+          <button class="header-button"><h1>I am batman</h1></button>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> 
+        </div>
+    </div>
+    <script src="input.js"></script> 
+</body>
+</html>
